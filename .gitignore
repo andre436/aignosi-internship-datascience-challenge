@@ -1,0 +1,5 @@
+.env*
+.venv/
+dados/*.csv
+node_modules/
+*.zip
