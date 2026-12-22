@@ -2,7 +2,7 @@
 const dlg=document.createElement('dialog')
 dlg.id='slidesView'
 dlg.setAttribute('aria-label','Apresentação sobre sílica')
-dlg.innerHTML='<div class="topBar"><b>Flotação &nbsp; / &nbsp; Apresentação</b><a download href="Flotacao-Aignosi.pptx">↓ Baixar PPTX</a><button aria-label="Fechar apresentação">×</button></div><div id="screen"><img alt="Carregando apresentação"></div><div class="bottomBar"><button aria-label="Slide anterior">←</button><output aria-live="polite"></output><button aria-label="Próximo slide">→</button><input type="range" min="1" max="18" aria-label="Escolher slide"><button id="expand" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>'
+dlg.innerHTML='<div class="topBar"><b>Flotação &nbsp; / &nbsp; Apresentação</b><a download href="Flotacao-Aignosi.pptx">↓ Baixar PPTX</a><button aria-label="Fechar apresentação">×</button></div><div id="screen"><img alt="Carregando apresentação"></div><div class="bottomBar"><button aria-label="Slide anterior">←</button><output aria-live="polite"></output><button aria-label="Próximo slide">→</button><input type="range" min="1" max="24" aria-label="Escolher slide"><button id="expand" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>'
 document.body.append(dlg)
 const find=s=>dlg.querySelector(s),pic=find('img'),range=find('input'),[close,prev,next,full]=dlg.querySelectorAll('button')
 let i=0,x=0
@@ -22,7 +22,7 @@ document.querySelector('#openSlides').onclick=openSlides
 close.onclick=()=>dlg.close()
 dlg.onclose=()=>{if(location.hash==='#slides')history.replaceState(null,'',location.pathname+location.search)}
 prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);range.oninput=()=>show(+range.value-1)
-dlg.onkeydown=e=>{if(e.target===range)return;let n={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:17}[e.key];if(n!==undefined){e.preventDefault();show(n)}}
+dlg.onkeydown=e=>{if(e.target===range)return;let n={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:23}[e.key];if(n!==undefined){e.preventDefault();show(n)}}
 pic.ontouchstart=e=>x=e.touches[0].clientX
 pic.ontouchend=e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45)show(i-Math.sign(dx))}
 full.onclick=()=>dlg.classList.toggle('expanded')

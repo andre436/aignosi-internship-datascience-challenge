@@ -37,4 +37,6 @@ O script grava e substitui os relatórios em resultados/. O ZIP Projeto inclui o
 
 ## Apresentação
 
-[Assistir aos 18 slides](https://aignosi-flotacao-436.vercel.app/#slides) ou abrir index.html e escolher Ver slides. Use as setas ou deslize no celular. O leitor exibe imagens do PowerPoint. Baixe o PPTX para editar os gráficos.
+[Assistir aos 24 slides](https://aignosi-flotacao-436.vercel.app/#slides) ou abrir index.html e escolher Ver slides. Use as setas ou deslize no celular. O leitor exibe imagens do PowerPoint. Baixe o PPTX para editar os gráficos.
+
+[Referências do tratamento, com páginas ampliáveis](https://aignosi-flotacao-436.vercel.app/#livros). As imagens de OpenIntro Statistics têm licença CC BY-SA 3.0 e as de Think Stats, CC BY-NC-SA 4.0. Os créditos e as licenças acompanham cada página.
