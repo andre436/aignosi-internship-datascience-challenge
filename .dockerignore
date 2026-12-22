@@ -1,0 +1,8 @@
+.env*
+.git
+dados
+resultados
+*.zip
+node_modules
+.venv
+.obsidian

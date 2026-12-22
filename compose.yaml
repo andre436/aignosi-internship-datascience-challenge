@@ -1,0 +1,15 @@
+services:
+  painel:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-8080}:8080"
+    environment:
+      GROQ_API_KEY: "${GROQ_API_KEY:-}"
+  analise:
+    profiles: ["analise"]
+    build:
+      context: .
+      dockerfile: Dockerfile.analise
+    volumes:
+      - ./dados:/app/dados:ro
+      - ./resultados:/app/resultados
